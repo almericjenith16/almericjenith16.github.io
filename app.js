@@ -231,20 +231,6 @@ searchInput.addEventListener('input', (event) => {
   renderProjects();
 });
 
-// Optional profile photo loader (if profile.jpg is placed in repo root)
-const profilePhoto = document.getElementById('profile-photo');
-const avatarFallback = document.getElementById('avatar-fallback');
-if (profilePhoto && avatarFallback) {
-  profilePhoto.addEventListener('load', () => {
-    profilePhoto.hidden = false;
-    avatarFallback.hidden = true;
-  });
-  if (profilePhoto.complete && profilePhoto.naturalWidth > 0) {
-    profilePhoto.hidden = false;
-    avatarFallback.hidden = true;
-  }
-}
-
 // Theme toggle
 const themeToggle = document.getElementById('theme-toggle');
 const themeLabel = themeToggle?.querySelector('.theme-label');

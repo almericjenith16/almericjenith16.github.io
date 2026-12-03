@@ -402,6 +402,7 @@ code {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
+  object-position: 50% 25%;
 }
 
 .avatar-monogram {
