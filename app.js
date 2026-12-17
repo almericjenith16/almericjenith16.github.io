@@ -1,20 +1,20 @@
 const PROJECTS = [
   {
-    id: 'phantomguard',
-    title: 'PhantomGuard (CyberSentinel AI)',
-    category: 'soc',
-    categoryLabel: 'AI & SOC Defense',
-    stack: ['Python', 'FastAPI', 'React', 'TypeScript', 'PyTorch', 'Scikit-learn'],
+    id: 'starkearth',
+    title: 'StarkEarth — 3D Gesture Earth',
+    category: 'interactive',
+    categoryLabel: '3D & Vision',
+    stack: ['TypeScript', '3D Particles', 'Hand Gestures'],
     summary:
-      'Full-stack AI-powered SOC and GRC defense platform with a 5-agent autonomous pipeline (Sentinel, Hunter, Investigator, Defender, Reporter), hybrid ML/DL anomaly detection, SHA-256 File Integrity Monitoring, Ransomware Entropy Defense, MITRE ATT&CK forensics, Honeypot, and WebSocket D3/Recharts dashboards.',
-    repoUrl: 'https://github.com/almericjenith16/PhantomGuard',
-    command: 'git clone https://github.com/almericjenith16/PhantomGuard.git\ncd PhantomGuard\ndocker compose up --build'
+      'Holographic golden-particle 3D Earth controlled in real time by hand gestures for spatial manipulation and visual telemetry.',
+    repoUrl: 'https://github.com/almericjenith16/StarkEarth',
+    command: 'git clone https://github.com/almericjenith16/StarkEarth.git\ncd StarkEarth\nnpm install && npm run dev'
   },
   {
     id: 'phishing-url-detector',
     title: 'Phishing URL Detector',
     category: 'detection',
-    categoryLabel: 'Detection & Analysis',
+    categoryLabel: 'Analysis & Auditing',
     stack: ['Python', 'URL Heuristics', 'Phishing Analysis'],
     summary:
       'Evaluates URLs in real time for insecure HTTP schemes, embedded @ symbols, excessive hyphens, and high-risk phishing keywords to classify links as safe or suspicious.',
@@ -23,12 +23,12 @@ const PROJECTS = [
   },
   {
     id: 'log-intrusion-detector',
-    title: 'Log Intrusion Detector',
+    title: 'Log Audit & Brute-Force Analyzer',
     category: 'detection',
-    categoryLabel: 'Detection & Analysis',
-    stack: ['Python', 'Log Analysis', 'Brute-Force Detection'],
+    categoryLabel: 'Analysis & Auditing',
+    stack: ['Python', 'Log Analysis', 'Burst Detection'],
     summary:
-      'Parses authentication logs to audit successful logins and detect time-window brute-force attacks (3 or more failures from the same user and IP within 60 seconds).',
+      'Parses authentication logs to audit successful logins and detect time-window brute-force bursts (3 or more failures from the same user and IP within 60 seconds).',
     repoUrl: 'https://github.com/almericjenith16/log-intrusion-detector',
     command: 'git clone https://github.com/almericjenith16/log-intrusion-detector.git\ncd log-intrusion-detector\npython log_analyzer.py'
   },
@@ -81,7 +81,7 @@ const PROJECTS = [
     title: 'Login Attempt Limiter',
     category: 'auth',
     categoryLabel: 'Auth & Cryptography',
-    stack: ['Python', 'Brute-Force Defense', 'Account Lockout'],
+    stack: ['Python', 'Auth Hardening', 'Account Lockout'],
     summary:
       'Authentication guard enforcing a 3-attempt threshold and locking accounts automatically after repeated failed credential checks.',
     repoUrl: 'https://github.com/almericjenith16/login-attempt-limiter',
