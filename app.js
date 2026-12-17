@@ -334,9 +334,10 @@ copyBtn?.addEventListener('click', async () => {
   }
 });
 
-// Interactive Hero Spotlight
+// Interactive Hero Spotlight + 3D Operator Card Depth Tilt
 function initSpotlight() {
   const stage = document.querySelector('.spotlight-stage');
+  const tiltCard = document.querySelector('.tilt-card');
   if (!stage || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   let rect = stage.getBoundingClientRect();
@@ -352,6 +353,20 @@ function initSpotlight() {
     stage.style.setProperty('--mouse-x', `${x.toFixed(2)}%`);
     stage.style.setProperty('--mouse-y', `${y.toFixed(2)}%`);
   });
+
+  if (tiltCard) {
+    tiltCard.addEventListener('pointermove', (e) => {
+      const box = tiltCard.getBoundingClientRect();
+      const nx = (e.clientX - box.left) / box.width - 0.5;
+      const ny = (e.clientY - box.top) / box.height - 0.5;
+      tiltCard.style.setProperty('--tilt-y', `${(nx * 7).toFixed(2)}deg`);
+      tiltCard.style.setProperty('--tilt-x', `${(-ny * 7).toFixed(2)}deg`);
+    });
+    tiltCard.addEventListener('pointerleave', () => {
+      tiltCard.style.setProperty('--tilt-y', '0deg');
+      tiltCard.style.setProperty('--tilt-x', '0deg');
+    });
+  }
 }
 
 // Fallback for Scroll Progress Indicator when native scroll() timeline is unsupported
