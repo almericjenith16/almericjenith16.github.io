@@ -3,51 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Almeric Jenith I | Cybersecurity Portfolio &amp; Cyber Ops Resume</title>
-  <meta name="description" content="Cybersecurity portfolio and resume of Almeric Jenith I — B.E. ECE student (2028), active CTF competitor (1st Place TomCTF &amp; Aura CTF), and Python security tool builder.">
-  <meta name="theme-color" content="#050507">
-  <meta property="og:title" content="Almeric Jenith I | Cybersecurity Portfolio &amp; Cyber Ops Resume">
-  <meta property="og:description" content="CTF competitor, Python security tool developer, and Cybersecurity Intern candidate. Explore GitHub projects, LinkedIn, certifications, and competition records.">
+  <title>Almeric Jenith I | Cybersecurity, VAPT &amp; GRC Portfolio</title>
+  <meta name="description" content="Cybersecurity portfolio and dossier of Almeric Jenith I — B.E. ECE (2028), Black Hat India 2026 Official CTF (#195), 1st Place Aura CTF &amp; TomCTF, 3rd Place OXCODE CTF (Naipunniya University), and creator of PhantomGuard AI.">
+  <meta property="og:title" content="Almeric Jenith I | Cybersecurity, VAPT &amp; GRC Portfolio">
+  <meta property="og:description" content="Autonomous cyber defense (PhantomGuard AI), VAPT &amp; SOC tooling, Black Hat India #195, and 3x CTF podium placements.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
-  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
-  <canvas id="cyber-canvas" class="cyber-canvas" aria-hidden="true"></canvas>
-  <div class="scanline-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Tactile Film Grain & Atmospheric Stage -->
+  <div class="cinema-stage" aria-hidden="true">
+    <div class="cinema-glow glow-tungsten"></div>
+    <div class="cinema-glow glow-crimson"></div>
+    <div class="cinema-grid"></div>
+    <div class="cinema-grain"></div>
+    <div class="cinema-vignette"></div>
+  </div>
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Almeric Jenith I Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
-            <path d="M16 3L27 7.5V15.5C27 22.3 22.2 27.3 16 29C9.8 27.3 5 22.3 5 15.5V7.5L16 3Z" stroke="currentColor" stroke-width="2" />
-            <path d="M11 19L16 10L21 19M13 16.5H19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </span>
+        <span class="brand-mark" aria-hidden="true">AJ</span>
         <span class="brand-text">almeric<span class="brand-accent">.sec</span></span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
         <ul>
+          <li><a href="#flagship">Flagship</a></li>
           <li><a href="#skills">Arsenal</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#achievements">CTF Ops</a></li>
-          <li><a href="#certifications">Certs</a></li>
+          <li><a href="#achievements">CTF Records</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="fx-toggle" class="icon-btn icon-btn-mono">Pause FX</button>
         <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch color theme" title="Toggle light/dark theme">
           <span class="theme-label" aria-hidden="true">Light</span>
         </button>
@@ -57,64 +56,77 @@
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
-    <section id="top" class="hero section">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>OPEN FOR CYBERSECURITY INTERNSHIPS &bull; COIMBATORE, INDIA</span>
-          </p>
-
-          <h1 class="hero-title">
-            <span class="hero-kicker">CYBERSECURITY PORTFOLIO &amp; RESUME</span>
-            <span class="hero-name">Almeric Jenith I</span>
-          </h1>
-
-          <p class="hero-subtitle">
-            B.E. Electronics &amp; Communication Engineering (2028) <span class="sep">//</span> 2x CTF Winner <span class="sep">//</span> Python Security Tooling
-          </p>
-
-          <p class="hero-summary">
-            Cybersecurity enthusiast and Capture The Flag competitor with <strong>1st Place finishes at TomCTF and Aura CTF</strong> plus multiple national finalist placements. Experienced in building Python security utilities—including phishing detection, log-based intrusion alerting, OTP 2FA, and port scanning—alongside hands-on traffic and vulnerability analysis with Burp Suite, Wireshark, and Nmap.
-          </p>
-
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="https://github.com/almericjenith16" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.22.7-3.9-1.39-3.9-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.57-.29-5.27-1.28-5.27-5.72 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.18 1.19a11.06 11.06 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.63 1.6.23 2.78.11 3.07.74.81 1.19 1.85 1.19 3.11 0 4.45-2.71 5.42-5.29 5.71.41.36.78 1.06.78 2.15v3.18c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
-              GitHub Profile
-            </a>
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/almeric-jenith-571120389" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
-              LinkedIn
-            </a>
-            <a class="btn btn-outline" href="#projects">Explore 10 Tools</a>
-          </div>
-
-          <dl class="hero-metrics">
-            <div class="metric-card cyber-corners">
-              <dt>CTF RECORD</dt>
-              <dd>2x 1st Place</dd>
-            </div>
-            <div class="metric-card cyber-corners">
-              <dt>SECURITY REPOS</dt>
-              <dd>10 Public Tools</dd>
-            </div>
-            <div class="metric-card cyber-corners">
-              <dt>FINALS &amp; TOP 5</dt>
-              <dd>6 Ranked Runs</dd>
-            </div>
-            <div class="metric-card cyber-corners">
-              <dt>CGPA (ECE '28)</dt>
-              <dd>7.6 / 10</dd>
-            </div>
-          </dl>
+    <!-- Hero Dossier -->
+    <section id="top" class="hero section spotlight-stage">
+      <div class="spotlight-layer" aria-hidden="true"></div>
+      <div class="container">
+        <div class="film-topbar" aria-hidden="true">
+          <span>CASE FILE // 2026.12</span>
+          <span class="film-rule"></span>
+          <span>COIMBATORE, IN &bull; 11.0168&deg; N, 76.9558&deg; E</span>
         </div>
 
-        <aside class="hero-profile-card cyber-corners" aria-label="Operator profile and interactive terminal">
-          <div class="profile-head">
-            <div class="avatar-hud">
-              <div class="avatar-ring" aria-hidden="true"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              VAPT, SOC &amp; GRC Analyst Intern &bull; Alfrah Cognix Trainee
+            </p>
+            <h1 class="hero-title">
+              <span class="hero-kicker">OFFENSIVE PRECISION // DEFENSIVE ARCHITECTURE</span>
+              <span class="hero-name">Almeric Jenith I</span>
+              <span class="hero-editorial">Engineering autonomous defense &amp; verifiable security systems.</span>
+            </h1>
+            <p class="hero-summary">
+              B.E. Electronics &amp; Communication Engineering student (2028) and Capture The Flag competitor with
+              <strong>1st Place wins at Aura CTF and TomCTF</strong>, <strong>3rd Place at OXCODE CTF (Naipunniya University)</strong>,
+              and <strong>Black Hat India 2026 Official CTF (#195)</strong>. Builder of <strong>PhantomGuard (CyberSentinel AI)</strong>
+              and 10 open-source Python security tools alongside hands-on VAPT with Burp Suite, Metasploit, Wireshark, and Nmap.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="https://github.com/almericjenith16" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.22.7-3.9-1.39-3.9-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.57-.29-5.27-1.28-5.27-5.72 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.18 1.19a11.06 11.06 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.63 1.6.23 2.78.11 3.07.74.81 1.19 1.85 1.19 3.11 0 4.45-2.71 5.42-5.29 5.71.41.36.78 1.06.78 2.15v3.18c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                GitHub Profile
+              </a>
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/almeric-jenith-571120389" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                LinkedIn
+              </a>
+              <a class="btn btn-outline" href="#projects">Explore 11 Security Repos</a>
+            </div>
+
+            <dl class="hero-metrics">
+              <div class="metric-card">
+                <dt>CTF Podiums</dt>
+                <dd>2x 1st &bull; 3rd OXCODE</dd>
+              </div>
+              <div class="metric-card">
+                <dt>Black Hat India '26</dt>
+                <dd>Rank #195 Official</dd>
+              </div>
+              <div class="metric-card">
+                <dt>Security Repos</dt>
+                <dd>11 Public Builds</dd>
+              </div>
+              <div class="metric-card">
+                <dt>B.E. ECE ('28)</dt>
+                <dd>7.6 CGPA</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-profile-card" aria-label="Operator dossier card">
+            <div class="card-telemetry" aria-hidden="true">
+              <span>DOSSIER // OP-AJ16</span>
+              <span class="telemetry-pill">VERIFIED</span>
+            </div>
+
+            <div class="portrait-stage">
+              <span class="crop-mark tl" aria-hidden="true"></span>
+              <span class="crop-mark tr" aria-hidden="true"></span>
+              <span class="crop-mark bl" aria-hidden="true"></span>
+              <span class="crop-mark br" aria-hidden="true"></span>
               <div class="avatar-frame" id="avatar-frame">
                 <img
                   id="profile-photo"
@@ -126,249 +138,274 @@
                 >
               </div>
             </div>
-            <div class="profile-id-meta">
-              <span class="clearance-tag">APPSEC &bull; NETSEC &bull; SOC</span>
-              <p class="handle">@almericjenith16</p>
-              <p class="focus-line">B.E. ECE '28 &bull; 2x CTF Winner</p>
-            </div>
-          </div>
 
-          <div class="terminal-badge" aria-label="Interactive security terminal">
-            <div class="terminal-bar">
-              <div class="terminal-dots" aria-hidden="true">
+            <div class="terminal-badge" aria-label="Security profile summary">
+              <div class="terminal-bar" aria-hidden="true">
                 <span></span><span></span><span></span>
+                <code>cat operator.profile</code>
               </div>
-              <code>almeric@sec:~$</code>
-              <span class="terminal-status">ONLINE</span>
+              <ul class="profile-facts">
+                <li><span>Target</span><strong>VAPT / SOC / GRC Intern</strong></li>
+                <li><span>Training</span><strong>Alfrah Cognix, BLR</strong></li>
+                <li><span>Flagship</span><strong>PhantomGuard AI</strong></li>
+                <li><span>Arsenal</span><strong>Burp, Metasploit, Nmap</strong></li>
+              </ul>
             </div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-            <div class="terminal-output" id="terminal-output" aria-live="polite">
-              <p class="term-line"><span class="term-prompt">$</span> whoami</p>
-              <p class="term-res">Almeric Jenith I &mdash; Cybersecurity Intern Candidate (ECE '28)</p>
-              <p class="term-line"><span class="term-prompt">$</span> focus --domains</p>
-              <p class="term-res">AppSec, Network Recon, Intrusion &amp; Phishing Detection, Python</p>
-              <p class="term-line"><span class="term-prompt">$</span> ctf --highlights</p>
-              <p class="term-res">1st TomCTF | 1st Aura CTF | 4th Dooms | 5th Axio 2026</p>
+    <div class="anamorphic-rule" aria-hidden="true"></div>
+
+    <!-- Flagship & Training Spotlight -->
+    <section id="flagship" class="section section-textured">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">01 // Feature Presentation &amp; Field Training</p>
+          <h2>PhantomGuard AI &amp; Cybersecurity Internship</h2>
+          <p class="section-desc">Flagship autonomous SOC/GRC architecture paired with hands-on VAPT training earned through 1st Place CTF performance.</p>
+        </div>
+
+        <div class="flagship-grid">
+          <article class="card flagship-card">
+            <div class="flagship-head">
+              <div>
+                <span class="badge badge-tungsten">Flagship Platform &bull; 2026</span>
+                <h3>PhantomGuard (CyberSentinel AI)</h3>
+                <p class="org">Autonomous Cyber Defense, SOC &amp; GRC Platform</p>
+              </div>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/almericjenith16/PhantomGuard" target="_blank" rel="noopener noreferrer">GitHub Repo &nearr;</a>
             </div>
+            <p class="project-desc">
+              Full-stack AI-powered SOC and GRC defense platform built with FastAPI, React, TypeScript, SQLAlchemy, Scikit-learn, and PyTorch for real-time threat detection, forensic auditing, and automated containment.
+            </p>
+            <ul class="bullet-list">
+              <li><strong>5-Agent Defense Pipeline:</strong> <code>Sentinel</code> &rarr; <code>Hunter</code> &rarr; <code>Investigator</code> &rarr; <code>Defender</code> &rarr; <code>Reporter</code> ingesting live telemetry and generating incident reports.</li>
+              <li><strong>Hybrid ML/DL Detection:</strong> Isolation Forest + Random Forest classifiers paired with a PyTorch flow autoencoder.</li>
+              <li><strong>GRC &amp; Forensics:</strong> JWT auth, PBKDF2-SHA256 (200k iterations), RBAC, SHA-256 File Integrity Monitoring, Ransomware Entropy Defense (&gt;7.2 Shannon entropy), and MITRE ATT&amp;CK mapping.</li>
+              <li><strong>Active Deception &amp; Telemetry:</strong> TCP/HTTP Honeypot, Phishing Analyzer, Network IDS, Cyber Range, and live WebSocket dashboards (D3.js &amp; Recharts).</li>
+            </ul>
+          </article>
 
-            <div class="terminal-chips" role="group" aria-label="Quick terminal commands">
-              <button type="button" class="chip-btn" data-cmd="whoami">whoami</button>
-              <button type="button" class="chip-btn" data-cmd="ctf">ctf</button>
-              <button type="button" class="chip-btn" data-cmd="skills">skills</button>
-              <button type="button" class="chip-btn" data-cmd="tools">tools</button>
-              <button type="button" class="chip-btn" data-cmd="contact">contact</button>
-              <button type="button" class="chip-btn" data-cmd="clear">clear</button>
+          <article class="card timeline-card">
+            <div class="timeline-header">
+              <div>
+                <span class="badge badge-crimson">Training Internship &bull; 2026</span>
+                <h3>Cybersecurity Training Intern</h3>
+                <p class="org">Alfrah Cognix Innovations, Bangalore</p>
+              </div>
             </div>
-
-            <form id="terminal-form" class="terminal-input-row" autocomplete="off">
-              <label class="sr-only" for="terminal-input">Run terminal command (type help for options)</label>
-              <span class="term-prompt" aria-hidden="true">&gt;_</span>
-              <input id="terminal-input" type="text" placeholder="Type help, whoami, ctf, tools, clear..." spellcheck="false">
-              <button type="submit" class="term-run-btn">RUN</button>
-            </form>
-          </div>
-        </aside>
+            <p class="project-desc">
+              Awarded complimentary cybersecurity training as part of the <strong>1st Place Internship Opportunity</strong> won at <strong>Aura CTF (Mahendra College)</strong>.
+            </p>
+            <ul class="bullet-list">
+              <li>Practicing Vulnerability Assessment &amp; Penetration Testing (VAPT) workflows with Nmap, Burp Suite, Metasploit, and Wireshark.</li>
+              <li>Building operational foundations in networking protocols, SOC log triage, access control (RBAC, Least Privilege), and GRC risk &amp; compliance concepts.</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Technical Skills -->
-    <section id="skills" class="section section-alt">
+    <section id="skills" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="section-tag">01 // Core Capabilities</p>
-          <h2>Technical Skills</h2>
-          <p class="section-desc">Core security domains, reconnaissance tools, defensive engineering concepts, and programming languages.</p>
+          <p class="section-tag">02 // Capabilities</p>
+          <h2>Technical Arsenal</h2>
+          <p class="section-desc">VAPT tooling, SOC/GRC foundations, AI anomaly detection, and security engineering stack.</p>
         </div>
 
         <div class="skills-grid">
-          <article class="card skill-card cyber-corners">
-            <div class="card-head-row">
-              <span class="card-index">MOD_01</span>
-              <h3>Security Domains</h3>
-            </div>
+          <article class="card skill-card">
+            <h3>Security &amp; GRC Domains</h3>
             <ul class="tag-list">
+              <li>VAPT Fundamentals</li>
+              <li>SOC Detection &amp; Log Monitoring</li>
+              <li>GRC (Risk &amp; Compliance)</li>
+              <li>RBAC &amp; Least Privilege</li>
+              <li>Digital Forensics</li>
               <li>Network Security</li>
-              <li>Web Application Security</li>
-              <li>Vulnerability Assessment</li>
-              <li>Penetration Testing Fundamentals</li>
-              <li>Network Reconnaissance</li>
+              <li>Web App Security</li>
             </ul>
           </article>
 
-          <article class="card skill-card cyber-corners">
-            <div class="card-head-row">
-              <span class="card-index">MOD_02</span>
-              <h3>Security Tools</h3>
-            </div>
+          <article class="card skill-card">
+            <h3>VAPT &amp; Defense Tools</h3>
             <ul class="tag-list">
+              <li>Metasploit</li>
               <li>Burp Suite</li>
               <li>Wireshark</li>
               <li>Nmap</li>
               <li>Kali Linux</li>
-              <li>Git &amp; GitHub</li>
+              <li>Honeypots</li>
+              <li>File Integrity Monitoring</li>
+              <li>MITRE ATT&amp;CK Mapping</li>
             </ul>
           </article>
 
-          <article class="card skill-card cyber-corners">
-            <div class="card-head-row">
-              <span class="card-index">MOD_03</span>
-              <h3>Security Concepts</h3>
-            </div>
-            <ul class="tag-list">
-              <li>Intrusion Detection</li>
-              <li>Log Analysis</li>
-              <li>Phishing Analysis</li>
-              <li>Packet Analysis</li>
-              <li>Port Scanning</li>
-              <li>Authentication (OTP / 2FA)</li>
-              <li>Password Hashing</li>
-              <li>Session Management</li>
-              <li>File Encryption</li>
-            </ul>
-          </article>
-
-          <article class="card skill-card cyber-corners">
-            <div class="card-head-row">
-              <span class="card-index">MOD_04</span>
-              <h3>Programming &amp; Web</h3>
-            </div>
+          <article class="card skill-card">
+            <h3>Programming &amp; Web</h3>
             <ul class="tag-list">
               <li>Python</li>
+              <li>TypeScript / JS</li>
               <li>Java</li>
+              <li>FastAPI</li>
               <li>Flask</li>
-              <li>HTML5</li>
-              <li>CSS3</li>
+              <li>React</li>
+              <li>SQLAlchemy</li>
+              <li>Docker &amp; Git</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>AI / ML for Security</h3>
+            <ul class="tag-list">
+              <li>PyTorch (Autoencoders)</li>
+              <li>Scikit-learn (Isolation Forest)</li>
+              <li>Random Forest</li>
+              <li>Anomaly Scoring</li>
+              <li>Entropy Analysis</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
+    <div class="anamorphic-rule" aria-hidden="true"></div>
+
     <!-- Projects -->
-    <section id="projects" class="section">
+    <section id="projects" class="section section-textured">
       <div class="container">
         <div class="section-head">
-          <p class="section-tag">02 // Open-Source Tooling</p>
+          <p class="section-tag">03 // Open Source on GitHub</p>
           <h2>Cybersecurity Projects</h2>
-          <p class="section-desc">All 10 security utilities are open-source and publicly deployed on GitHub under <code>almericjenith16</code>.</p>
+          <p class="section-desc">11 public security platforms and tools available on GitHub under <code>almericjenith16</code>. Select any card to inspect commands.</p>
         </div>
 
         <search class="project-controls" aria-label="Filter cybersecurity projects">
           <div class="filter-pills" role="group" aria-label="Category filter">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (10)</button>
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (11)</button>
+            <button type="button" class="filter-btn" data-filter="soc" aria-pressed="false">AI &amp; SOC Defense</button>
             <button type="button" class="filter-btn" data-filter="detection" aria-pressed="false">Detection &amp; Analysis</button>
             <button type="button" class="filter-btn" data-filter="auth" aria-pressed="false">Auth &amp; Cryptography</button>
             <button type="button" class="filter-btn" data-filter="network" aria-pressed="false">Network &amp; Recon</button>
           </div>
           <div class="search-box">
             <label class="sr-only" for="project-search">Search projects</label>
-            <input type="search" id="project-search" placeholder="Search tools (e.g., phishing, OTP, Flask, port)..." autocomplete="off">
+            <input type="search" id="project-search" placeholder="Search projects (e.g., PhantomGuard, phishing, OTP, port)..." autocomplete="off">
           </div>
         </search>
 
-        <p id="project-count" class="results-status" aria-live="polite">Showing 10 of 10 projects</p>
+        <p id="project-count" class="results-status" aria-live="polite">Showing 11 of 11 projects</p>
 
         <div id="projects-grid" class="projects-grid"></div>
       </div>
     </section>
 
     <!-- CTF & Achievements -->
-    <section id="achievements" class="section section-alt">
+    <section id="achievements" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="section-tag">03 // Competitive Track Record</p>
+          <p class="section-tag">04 // Competitive Records</p>
           <h2>CTF Competitions &amp; Leadership</h2>
-          <p class="section-desc">Verified podium placements, finalist qualifications, and technical leadership credentials.</p>
+          <p class="section-desc">Verified podium placements, official Black Hat India participation, finalist qualifications, and leadership credentials.</p>
         </div>
 
         <div class="achievements-grid">
-          <article class="card record-card highlight cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill rank-gold">1st Place</span>
-              <span class="rank-code">#01 // WINNER</span>
-            </div>
-            <h3>TomCTF</h3>
-            <p>Secured overall 1st Place finish in Capture The Flag cybersecurity challenges.</p>
-          </article>
-
-          <article class="card record-card highlight cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill rank-gold">1st Place</span>
-              <span class="rank-code">#01 // INTERNSHIP</span>
-            </div>
+          <article class="card record-card highlight highlight-gold">
+            <span class="rank-pill rank-gold">1st Place</span>
             <h3>Aura CTF</h3>
-            <p>Won 1st Place and earned an Internship Opportunity through CTF performance.</p>
+            <p class="record-venue">Mahendra College &bull; 2026</p>
+            <p>Won 1st Place and earned a Cybersecurity Training Internship Opportunity at Alfrah Cognix Innovations, Bangalore.</p>
           </article>
 
-          <article class="card record-card cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill">4th Place</span>
-              <span class="rank-code">TOP 5</span>
-            </div>
+          <article class="card record-card highlight highlight-gold">
+            <span class="rank-pill rank-gold">1st Place</span>
+            <h3>TomCTF</h3>
+            <p class="record-venue">Overall Winner</p>
+            <p>Secured overall 1st Place finish across multi-category Capture The Flag security challenges.</p>
+          </article>
+
+          <article class="card record-card highlight highlight-bronze">
+            <span class="rank-pill rank-bronze">3rd Place</span>
+            <h3>OXCODE CTF</h3>
+            <p class="record-venue">Naipunniya University</p>
+            <p>Secured 3rd Place podium finish in competitive OXCODE Capture The Flag challenges at Naipunniya University.</p>
+          </article>
+
+          <article class="card record-card highlight highlight-crimson">
+            <span class="rank-pill rank-crimson">Rank #195</span>
+            <h3>Black Hat India 2026 Official CTF</h3>
+            <p class="record-venue">Team: BitBr34ker5 &bull; CTF7-2026-3973</p>
+            <p>Official Certificate of Participation competing in Black Hat India 2026 CTF.</p>
+          </article>
+
+          <article class="card record-card">
+            <span class="rank-pill">4th Place</span>
             <h3>Dooms CTF</h3>
             <p>Top-5 leaderboard finish across multi-category security challenges.</p>
           </article>
 
-          <article class="card record-card cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill">5th Place</span>
-              <span class="rank-code">TOP 5</span>
-            </div>
+          <article class="card record-card">
+            <span class="rank-pill">5th Place</span>
             <h3>Axio CTF 2026</h3>
             <p>Placed 5th overall in competitive security problem-solving.</p>
           </article>
 
-          <article class="card record-card cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill">Finalist</span>
-              <span class="rank-code">FINALS</span>
-            </div>
+          <article class="card record-card">
+            <span class="rank-pill">Finalist</span>
+            <h3>Lun4R CTF 2026</h3>
+            <p class="record-venue">RIET, Thiruvananthapuram, Kerala</p>
+            <p>Qualified for the finals stage hosted by Rajadhani Institute of Engineering and Technology.</p>
+          </article>
+
+          <article class="card record-card">
+            <span class="rank-pill">Finalist</span>
             <h3>Null Origin CTF</h3>
             <p>Selected for the finals stage after qualifying rounds.</p>
           </article>
 
-          <article class="card record-card cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill">Finalist</span>
-              <span class="rank-code">KERALA</span>
-            </div>
-            <h3>Lunar CTF, Kerala</h3>
-            <p>Qualified for the finals in Kerala.</p>
+          <article class="card record-card">
+            <span class="rank-pill">2nd Place</span>
+            <h3>Paper Presentation</h3>
+            <p class="record-venue">KPR College of Engineering</p>
+            <p>Awarded 2nd Place in technical Paper Presentation Competition (Topic: <em>Smart Cart</em>).</p>
           </article>
 
-          <article class="card record-card cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill">2nd Place</span>
-              <span class="rank-code">KPRCE</span>
-            </div>
-            <h3>Paper Presentation Competition</h3>
-            <p>Awarded 2nd Place at KPR College of Engineering (Topic: <em>Smart Cart</em>).</p>
-          </article>
-
-          <article class="card record-card cyber-corners">
-            <div class="record-top">
-              <span class="rank-pill">Leadership</span>
-              <span class="rank-code">NCC 'C'</span>
-            </div>
+          <article class="card record-card">
+            <span class="rank-pill">Leadership</span>
             <h3>NCC 'C' Certificate</h3>
-            <p>Earned the National Cadet Corps 'C' Certificate recognizing leadership and discipline.</p>
+            <p>Earned the National Cadet Corps 'C' Certificate recognizing leadership, teamwork, and discipline.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Certifications -->
-    <section id="certifications" class="section">
+    <div class="anamorphic-rule" aria-hidden="true"></div>
+
+    <!-- Certifications & Education -->
+    <section id="certifications" class="section section-textured">
       <div class="container">
         <div class="section-head">
-          <p class="section-tag">04 // Verified Credentials</p>
+          <p class="section-tag">05 // Credentials</p>
           <h2>Certifications</h2>
-          <p class="section-desc">Academic, technical, and leadership certifications.</p>
+          <p class="section-desc">Verified technical, competition, and leadership credentials.</p>
         </div>
 
         <div class="certs-grid">
-          <article class="card cert-card cyber-corners">
+          <article class="card cert-card">
             <div class="cert-icon" aria-hidden="true">01</div>
+            <div>
+              <h3>Black Hat India 2026 Official CTF</h3>
+              <p class="org">Rank #195 &bull; Verify ID: CTF7-2026-3973</p>
+              <p class="cert-note">Official Certificate of Participation representing Team BitBr34ker5.</p>
+            </div>
+          </article>
+
+          <article class="card cert-card">
+            <div class="cert-icon" aria-hidden="true">02</div>
             <div>
               <h3>Java Programming Completion Certificate</h3>
               <p class="org">CSC Academy</p>
@@ -376,42 +413,41 @@
             </div>
           </article>
 
-          <article class="card cert-card cyber-corners">
-            <div class="cert-icon" aria-hidden="true">02</div>
+          <article class="card cert-card">
+            <div class="cert-icon" aria-hidden="true">03</div>
             <div>
               <h3>NCC 'C' Certificate</h3>
               <p class="org">National Cadet Corps</p>
-              <p class="cert-note">Highest senior division cadet credential demonstrating leadership, teamwork, and discipline.</p>
+              <p class="cert-note">Highest senior division cadet credential demonstrating leadership and discipline.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Education -->
-    <section id="education" class="section section-alt">
+    <section id="education" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="section-tag">05 // Academic Timeline</p>
+          <p class="section-tag">06 // Academic Background</p>
           <h2>Education</h2>
         </div>
 
         <div class="edu-grid">
-          <article class="card edu-card cyber-corners">
+          <article class="card edu-card">
             <span class="badge">Expected 2028</span>
             <h3>B.E. Electronics &amp; Communication Engineering</h3>
             <p class="org">Sri Shakthi Institute of Engineering and Technology</p>
-            <p class="score">CGPA: <strong>7.6</strong></p>
+            <p class="score">Coimbatore &bull; CGPA: <strong>7.6</strong></p>
           </article>
 
-          <article class="card edu-card cyber-corners">
+          <article class="card edu-card">
             <span class="badge">HSC &bull; State Board</span>
             <h3>Higher Secondary Certificate</h3>
             <p class="org">SSM Lakshmi Ammal Hr. Sec. School</p>
             <p class="score">Score: <strong>86%</strong></p>
           </article>
 
-          <article class="card edu-card cyber-corners">
+          <article class="card edu-card">
             <span class="badge">SSLC</span>
             <h3>Secondary School Leaving Certificate</h3>
             <p class="org">SSM Lakshmi Ammal Hr. Sec. School</p>
@@ -422,13 +458,13 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section">
+    <section id="contact" class="section section-textured">
       <div class="container">
-        <div class="card contact-panel cyber-corners">
+        <div class="card contact-panel">
           <div class="contact-info">
-            <p class="section-tag">06 // Direct Channels</p>
+            <p class="section-tag">07 // Direct Comms</p>
             <h2>Let's Connect</h2>
-            <p class="section-desc">Available for cybersecurity internships, CTF collaborations, and entry-level security engineering opportunities.</p>
+            <p class="section-desc">Available for Cybersecurity, VAPT, SOC, and GRC internships and collaborative security engineering.</p>
             <ul class="contact-list">
               <li>
                 <span>Email:</span>
@@ -468,7 +504,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 Almeric Jenith I &bull; <code>ALMERIC.SEC</code> Cybersecurity Portfolio.</p>
+      <p>&copy; 2026 Almeric Jenith I &bull; ALMERIC.SEC &bull; Cybersecurity, VAPT &amp; GRC Dossier</p>
       <p>
         <a href="https://github.com/almericjenith16" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
         <a href="https://www.linkedin.com/in/almeric-jenith-571120389" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -483,7 +519,7 @@
         <p id="dialog-category" class="section-tag"></p>
         <h2 id="dialog-title">Project Details</h2>
       </div>
-      <button type="submit" class="icon-btn" aria-label="Close project details">Close</button>
+      <button type="submit" class="icon-btn" id="dialog-close-btn" aria-label="Close project details">Close</button>
     </form>
     <div class="dialog-body">
       <p id="dialog-desc"></p>
@@ -492,12 +528,8 @@
         <ul id="dialog-tags" class="tag-list"></ul>
       </div>
       <div class="dialog-block">
-        <div class="dialog-cmd-head">
-          <h3>Run Locally</h3>
-          <button type="button" id="copy-cmd" class="btn btn-outline btn-xs">Copy Command</button>
-        </div>
+        <h3>Run Locally</h3>
         <pre role="region" aria-label="Terminal usage commands" tabindex="0"><code id="dialog-command"></code></pre>
-        <p id="copy-cmd-status" class="copy-status" aria-live="polite"></p>
       </div>
     </div>
     <div class="dialog-footer">
