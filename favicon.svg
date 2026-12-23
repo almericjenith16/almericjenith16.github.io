@@ -1,5 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="12" fill="#07070a" />
-  <path d="M32 6 L54 15 V31 C54 44.5 44.5 54.5 32 58 C19.5 54.5 10 44.5 10 31 V15 Z" fill="#12070a" stroke="#ff1e38" stroke-width="2.5" />
-  <text x="32" y="38" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="800" letter-spacing="1">AJ</text>
+  <defs>
+    <linearGradient id="favBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#290513" />
+      <stop offset="100%" stop-color="#220733" />
+    </linearGradient>
+    <linearGradient id="favStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#favBg)" />
+  <path d="M32 6 L54 15 V31 C54 44.5 44.5 54.5 32 58 C19.5 54.5 10 44.5 10 31 V15 Z" fill="#1D0412" stroke="url(#favStroke)" stroke-width="2.6" />
+  <polygon points="32,12 35,20 33,44 32,46 31,44 29,20" fill="#EF4444" fill-opacity="0.32" />
+  <text x="32" y="38" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="800" letter-spacing="1">AJ</text>
 </svg>

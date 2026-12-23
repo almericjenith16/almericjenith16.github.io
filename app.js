@@ -1,5 +1,49 @@
 const PROJECTS = [
   {
+    id: 'grc360',
+    title: 'GRC360 — Enterprise GRC Platform',
+    category: 'grc-defense',
+    categoryLabel: 'GRC & Defense',
+    stack: ['React', 'TypeScript', 'FastAPI', 'PostgreSQL', 'SQLAlchemy'],
+    summary:
+      'AI-powered Enterprise Governance, Risk & Compliance Management System built with React, TypeScript, FastAPI, and PostgreSQL/SQLAlchemy.',
+    repoUrl: 'https://github.com/almericjenith16/grc360',
+    command: 'git clone https://github.com/almericjenith16/grc360.git\ncd grc360'
+  },
+  {
+    id: 'phantomguard',
+    title: 'PhantomGuard — CyberSentinel AI',
+    category: 'grc-defense',
+    categoryLabel: 'GRC & Defense',
+    stack: ['Python', 'AI Cyber Defense', 'Security Automation'],
+    summary:
+      'CyberSentinel AI autonomous cyber defense platform engineered for intelligent threat monitoring and defensive automation.',
+    repoUrl: 'https://github.com/almericjenith16/PhantomGuard',
+    command: 'git clone https://github.com/almericjenith16/PhantomGuard.git\ncd PhantomGuard'
+  },
+  {
+    id: 'investigator-x',
+    title: 'INVESTIGATOR X — AI Investigation Platform',
+    category: 'grc-defense',
+    categoryLabel: 'GRC & Defense',
+    stack: ['React', 'TypeScript', 'FastAPI', 'LangGraph', 'Ollama', 'pgvector'],
+    summary:
+      'Local-first multi-agent AI digital investigation & intelligence platform featuring Cytoscape.js graphs, ECharts telemetry, Polars, LangGraph, and pgvector.',
+    repoUrl: 'https://github.com/almericjenith16/investigator-x',
+    command: 'git clone https://github.com/almericjenith16/investigator-x.git\ncd investigator-x'
+  },
+  {
+    id: 'soc-lab',
+    title: 'Windows SOC Lab',
+    category: 'grc-defense',
+    categoryLabel: 'GRC & Defense',
+    stack: ['Wazuh', 'Sysmon', 'PowerShell', 'Wireshark', 'CrowdSec'],
+    summary:
+      'Windows-only SOC lab environment combining Wazuh, Sysmon, Event Viewer, PowerShell, Atomic Red Team, Wireshark, and CrowdSec.',
+    repoUrl: 'https://github.com/almericjenith16/soc-lab',
+    command: 'git clone https://github.com/almericjenith16/soc-lab.git\ncd soc-lab'
+  },
+  {
     id: 'starkearth',
     title: 'StarkEarth — 3D Gesture Earth',
     category: 'interactive',
@@ -36,7 +80,7 @@ const PROJECTS = [
     id: 'secure-login-web',
     title: 'Secure Login Web Application',
     category: 'auth',
-    categoryLabel: 'Auth & Cryptography',
+    categoryLabel: 'IAM & Auth',
     stack: ['Python', 'Flask', 'SHA-256', 'HTML', 'CSS'],
     summary:
       'Flask authentication web app that hashes submitted credentials with SHA-256 via hashlib instead of storing plaintext passwords.',
@@ -47,7 +91,7 @@ const PROJECTS = [
     id: 'otp-authentication-system',
     title: 'OTP Authentication System',
     category: 'auth',
-    categoryLabel: 'Auth & Cryptography',
+    categoryLabel: 'IAM & Auth',
     stack: ['Python', '2FA / OTP', 'Time-Bound Auth'],
     summary:
       'Generates 6-digit one-time passwords with a strict 30-second verification window to protect login workflows against unauthorized access.',
@@ -58,10 +102,10 @@ const PROJECTS = [
     id: 'mini-port-scanner',
     title: 'Mini Port Scanner',
     category: 'network',
-    categoryLabel: 'Network & Recon',
+    categoryLabel: 'Network & Surface',
     stack: ['Python', 'Sockets', 'Port Scanning'],
     summary:
-      'TCP port scanner using socket.connect_ex across a target host and custom port range to enumerate open ports and exposed network surface.',
+      'TCP port scanner using socket.connect_ex across a target host and custom port range to enumerate open ports and exposed network services.',
     repoUrl: 'https://github.com/almericjenith16/mini-port-scanner',
     command: 'git clone https://github.com/almericjenith16/mini-port-scanner.git\ncd mini-port-scanner\npython port_scanner.py'
   },
@@ -69,7 +113,7 @@ const PROJECTS = [
     id: 'file-encryption-tool',
     title: 'File Encryption & Decryption Tool',
     category: 'auth',
-    categoryLabel: 'Auth & Cryptography',
+    categoryLabel: 'IAM & Auth',
     stack: ['Python', 'Shift Cipher', 'Encryption'],
     summary:
       'Command-line encryption and decryption utility transforming text payloads with a user-supplied numeric secret key.',
@@ -80,8 +124,8 @@ const PROJECTS = [
     id: 'login-attempt-limiter',
     title: 'Login Attempt Limiter',
     category: 'auth',
-    categoryLabel: 'Auth & Cryptography',
-    stack: ['Python', 'Auth Hardening', 'Account Lockout'],
+    categoryLabel: 'IAM & Auth',
+    stack: ['Python', 'Access Control', 'Account Lockout'],
     summary:
       'Authentication guard enforcing a 3-attempt threshold and locking accounts automatically after repeated failed credential checks.',
     repoUrl: 'https://github.com/almericjenith16/login-attempt-limiter',
@@ -91,7 +135,7 @@ const PROJECTS = [
     id: 'password-reset-system',
     title: 'Password Reset System',
     category: 'auth',
-    categoryLabel: 'Auth & Cryptography',
+    categoryLabel: 'IAM & Auth',
     stack: ['Python', 'Verification Code', 'Account Recovery'],
     summary:
       'Password recovery workflow validating registered usernames and verifying a 4-digit reset code before permitting credential updates.',
@@ -102,7 +146,7 @@ const PROJECTS = [
     id: 'password-security-checker',
     title: 'Password Strength Checker',
     category: 'auth',
-    categoryLabel: 'Auth & Cryptography',
+    categoryLabel: 'IAM & Auth',
     stack: ['Python', 'Password Auditing', 'CLI'],
     summary:
       'CLI password auditor scoring length (8+ characters), uppercase, lowercase, numeric, and special character diversity into Weak, Medium, or Strong.',
@@ -113,7 +157,7 @@ const PROJECTS = [
     id: 'gui-password-checker',
     title: 'GUI Password Strength Checker',
     category: 'auth',
-    categoryLabel: 'Auth & Cryptography',
+    categoryLabel: 'IAM & Auth',
     stack: ['Python', 'Tkinter', 'Desktop GUI'],
     summary:
       'Interactive Tkinter desktop GUI evaluating password complexity rules and displaying instant strength verdicts.',
@@ -313,7 +357,11 @@ themeToggle?.addEventListener('click', () => {
   const current = document.documentElement.getAttribute('data-theme') || 'dark';
   const next = current === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
-  localStorage.setItem('portfolio-theme', next);
+  try {
+    localStorage.setItem('portfolio-theme', next);
+  } catch {
+    // ignore storage errors
+  }
   syncThemeLabel();
 });
 
@@ -334,7 +382,7 @@ copyBtn?.addEventListener('click', async () => {
   }
 });
 
-// Interactive Hero Spotlight + 3D Operator Card Depth Tilt
+// Interactive Hero Spotlight + 3D Profile Card Tilt
 function initSpotlight() {
   const stage = document.querySelector('.spotlight-stage');
   const tiltCard = document.querySelector('.tilt-card');
@@ -398,7 +446,7 @@ function initScrollRevealFallback() {
   }
 
   document.documentElement.classList.add('js-reveal-ready');
-  const targets = document.querySelectorAll('.section-head, .flagship-card, .timeline-card, .record-card, .skill-card, .cert-card, .edu-card, .contact-panel');
+  const targets = document.querySelectorAll('.section-head, .flagship-card, .timeline-card, .record-card, .skill-card, .cert-card, .edu-card, .contact-panel, .interested-card');
 
   const observer = new IntersectionObserver(
     (entries) => {
